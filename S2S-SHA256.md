@@ -71,16 +71,7 @@ https://ads.tnkad.net/tnk/psb.postback.main?lb=s2s3&event=action_complete&cbid=8
 ```
 
 - Response Type : text/html  
-- Response Value :  S 또는 F
-- Example :    
-```
-S
-```
-   
-| 응답값 | 설명 |
-| --- | --- |
-| S | 성공 |
-| F | 실패 |
+- Response Value :  S 또는 F (응답값을 저장 할 필요는 없습니다)
 
 <br/><br/>
 
